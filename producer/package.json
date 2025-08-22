@@ -1,0 +1,15 @@
+{
+  "name": "bitcoin-mempool-producer",
+  "version": "1.0.0",
+  "description": "Kafka producer for Bitcoin mempool transactions",
+  "main": "src/producer.js",
+  "scripts": {
+    "start": "node src/producer.js"
+  },
+  "dependencies": {
+    "kafkajs": "^2.0.0",
+    "axios": "^0.21.1"
+  },
+  "author": "",
+  "license": "ISC"
+}

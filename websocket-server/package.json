@@ -1,0 +1,16 @@
+{
+  "name": "websocket-server",
+  "version": "1.0.0",
+  "description": "WebSocket server for broadcasting Bitcoin mempool transactions.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "ws": "^8.0.0",
+    "kafka-node": "^5.0.0",
+    "kafkajs": "^2.2.4"
+  },
+  "author": "",
+  "license": "ISC"
+}

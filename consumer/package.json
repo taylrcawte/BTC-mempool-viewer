@@ -1,0 +1,14 @@
+{
+  "name": "bitcoin-mempool-consumer",
+  "version": "1.0.0",
+  "description": "Kafka consumer for Bitcoin mempool transactions",
+  "main": "src/consumer.js",
+  "scripts": {
+    "start": "node src/consumer.js"
+  },
+  "dependencies": {
+    "kafkajs": "^2.0.0"
+  },
+  "author": "",
+  "license": "ISC"
+}
